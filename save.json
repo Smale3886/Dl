@@ -1,0 +1,12 @@
+{
+    "hungama": {
+        "command": "N_m3u8DL-RE.exe https://jiotvmblive.cdn.jio.com/bpk-tv/Hungama_BTS/output/index.mpd?__hdnea__=st=1766318281~exp=1766404681~acl=/*~hmac=b10a507e9a96e84531eac26815f2eb7ece6837c24b8a389a81739dc7cbadd65a --key 454f8353caac500d95d641e0c7cfe048:0aaca46ea0f5096335598781fbe590e4 --mux-after-done mkv --use-shaka-packager --save-name TAM --live-record-limit 00:00:10 --live-real-time-merge -sv best -sa all --thread-count 4",
+        "offset": "-2000",
+        "saved_at": "2025-12-21 22:55:42"
+    },
+    "disneychannel": {
+        "command": "N_m3u8DL-RE.exe https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_BTS/output/index.mpd?__hdnea__=st=1766318281~exp=1766404681~acl=/*~hmac=b10a507e9a96e84531eac26815f2eb7ece6837c24b8a389a81739dc7cbadd65a --key 5181d3e6698055578cedc5bfc86b3e56:3dca7917d8cf9bb7095dc72b48bdcd3c --mux-after-done mkv --use-shaka-packager --save-name test --live-record-limit 00:00:10 --live-real-time-merge -sv best -sa all --thread-count 4",
+        "offset": "-2000",
+        "saved_at": "2025-12-21 22:58:44"
+    }
+}
